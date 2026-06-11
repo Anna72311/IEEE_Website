@@ -1,0 +1,56 @@
+body{
+    background-image: url("https://img.freepik.com/free-vector/realistic-news-studio-background_23-2149985600.jpg?semt=ais_hybrid&w=740");
+    background-color: darkblue;
+    background-size:cover;
+    height:max-content;
+
+    text-align: center;
+    color:mintcream;
+    font-size: 18px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+a{
+    display:inline;
+    color:lightgreen;
+}
+table{
+    border-width: 10px;
+    border-color:mediumseagreen;
+    height:100px;
+    background-color: darkblue;
+    text-align: center;
+    padding: 1%;
+}
+tr{
+    height:300px;
+}
+
+@keyframes appear
+{
+    from{
+        opacity: 0;
+        scale: 0.8;
+    }
+    to{
+        opacity: 1;
+        scale:1;
+    }
+}
+img,tr{
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range:entry 0% cover 30%;
+}
+.animationimage,.animation{
+  opacity: 0; 
+  animation: fadeIn 1.5s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0; 
+  }
+  to {
+    opacity: 1;
+  }
+}

@@ -1,0 +1,33 @@
+div,form{
+    margin-left:3em;
+    margin-right:3em;
+}
+h1,h2,h3,h4,h5,h6{
+    text-align: center;
+}
+#PurpleFlowers,#WhiteFlowers,#BlueFlowers{
+    background-color: grey;
+    opacity:0.8;
+    height:200px;
+}
+.carousel,u{
+    margin-right:200px;
+}
+#ahandling{
+    margin-left:150px;
+    margin-top:80px;
+}
+
+#breakpoint{
+    padding:2em
+}
+body{
+    background-color: lightblue;
+}
+h1{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 50px;   
+}
+#alerts{
+    font-size:20px;
+}

@@ -1,0 +1,80 @@
+@keyframes Name {
+    from{
+        background-color:white;
+    }
+    to{
+        background-image: none;
+    }
+}
+@keyframes Name2 {
+    from{
+        background-color:rgb(1, 1, 118);
+    }
+    to{
+        background-image: none;
+    }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0; 
+  }
+  to {
+    opacity: 1;
+  }
+}
+#myVideo {
+    position:fixed;
+    background-size:cover;
+    align-items: center;
+  }
+  
+  .content {
+    position: fixed;
+    top: 15%;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.5);
+    color: #f1f1f1;
+    width: 100%;
+    padding: 20px;
+    animation: Name 3s;
+    font-size: 25px;
+  }
+  label{
+    color: #f1f1f1;
+    animation: Name 3s;
+    font-size: 32px;
+  }
+
+body{
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+    display:flex;
+    flex-wrap: wrap;
+}
+a{
+  color:whitesmoke;
+
+}
+.linkdeco{
+  background-color: rgb(1, 1, 118);
+  padding:20px;
+  animation: Name 3s;
+}
+button{
+  cursor:pointer;
+  padding:10px 20px;
+  background-color:cornflowerblue;
+  color:white;
+  font-size: 19px;
+  border-color: cornflowerblue;
+}
+input{
+  padding: 10px;
+  width:300px;
+  text-align: center;
+  font-size:20px;
+  background-color: rgb(218, 231, 235);
+  opacity:0.65;
+  border-color:  rgb(218, 231, 235);
+}

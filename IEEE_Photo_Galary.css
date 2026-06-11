@@ -1,0 +1,43 @@
+@keyframes Name {
+    from{
+        background-color:darkblue;
+    }
+    to{
+        background-image: none;
+        opacity:1;
+    }
+}
+h1{
+    background-color: floralwhite;
+      animation:Name 2s;
+      color:black;
+      font-size:50px;
+      text-align: center;
+      position:fixed;
+}
+
+body {
+    font-family: sans-serif;
+    background: floralwhite;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+          position:fixed;
+          margin-left:50px ;
+}
+table {
+    border-spacing: 15px;
+}
+td {
+    text-align: center;
+    font-weight: 600;
+    color: #333;
+}
+img {
+    border-radius: 12px;
+    box-shadow: 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+img:hover {
+    transform: scale(1.05);
+}

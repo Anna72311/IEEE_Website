@@ -1,0 +1,85 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightblue;
+}
+h1, h2 {
+    text-align: center;
+    background-color: wheat;
+    padding:20px;
+}
+.add-member-form {
+    background-color: wheat;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap; 
+    justify-content: center;
+}
+.add-member-form input[type="text"] {
+    padding: 12px;
+    border: 1px solid lightgray;
+    border-radius: 4px;
+    flex-grow: 1;
+    min-width: 150px;
+}
+.add-member-form button {
+    background-color: green;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+.add-member-form button:hover {
+    background-color: black;
+}
+
+.committee-members ul {
+    list-style: none;
+    padding: 0;
+}
+
+.committee-member {
+    background-color: wheat;
+    padding: 20px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.committee-member .member-name {
+    font-weight: bold;
+    color: #333;
+    flex-basis: 40%; 
+}
+
+.committee-member .member-role {
+    font-style: italic;
+    color: #555;
+    flex-basis: 40%; 
+    text-align: right;
+}
+
+.committee-member .remove-btn {
+    background-color: red;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 0.8em;
+    flex-basis: 15%; 
+    text-align: center;
+}
+
+.committee-member .remove-btn:hover {
+    background-color: black;
+}

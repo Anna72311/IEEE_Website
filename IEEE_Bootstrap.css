@@ -1,0 +1,47 @@
+div,form{
+    margin-left:3em;
+    margin-right:3em;
+}
+h1,h2,h3,h4,h5,h6{
+    text-align: center;
+}
+#PurpleFlowers{
+    background-color: purple;
+    opacity:0.6;
+}
+#WhiteFlowers{
+    background-color: darkgreen;
+    opacity:0.65;
+}
+#BlueFlowers{
+    background-color: grey;
+    opacity:0.8;
+}
+form{
+    background-color:rgb(211, 211, 211,0.7);
+    height:400px;
+    width:800px;
+    align-self: center;
+    margin-left:330px;
+    padding:10px;
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.carousel,u{
+    width:1000px;
+    height:500px;
+    margin-left: 150px;
+}
+#ahandling{
+    margin-left:150px;
+    margin-top:80px;
+}
+.maxclass{
+    height:100px;
+}
+.card{
+    margin-left:490px;
+}
+#breakpoint{
+    padding:2em
+}

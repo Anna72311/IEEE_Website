@@ -1,0 +1,95 @@
+body {
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    background: linear-gradient(to right, lightyellow,rgb(172, 229, 172));
+    text-align: center;
+}
+img {
+    display: block;
+    margin: 0 auto 30px;
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow:20px rgba(0, 0, 0, 0.15);
+    animation: fadeIn 2s ease-out;
+}
+
+b {
+    font-size:1.4em;
+    color:#2c3e50;
+    animation: slideIn 1s ease-out;
+}
+ul {
+    padding-left: 25px;
+    margin-bottom: 20px;
+    list-style-type: none;
+    animation: fadeInUp 1.2s ease-out;
+}
+li{
+    font-weight: bold;
+    padding-bottom: 10px;
+}
+form {
+    background:rgb(170, 225, 170);
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 850px;
+    margin: 0 auto;
+    box-shadow: 25px rgba(0, 0, 0, 0.1);
+    animation: popUp 1s ease-out;
+}
+
+input[type="text"],input[type="email"],input[type="number"],input[type="date"],select,textarea {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    text-align:center;
+    box-sizing: border-box;
+}
+input[type="submit"],input[type="reset"] {
+    padding: 15px;
+    background-color: green;
+    color: white;
+    border-radius: 6px;
+    font-size: 20px;
+    cursor: pointer;
+}
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@keyframes slideIn {
+    from {
+        transform: translateX(-100px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+@keyframes popUp {
+    from {
+        transform: scale(0.9);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}

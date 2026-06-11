@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volunteer Form</title>
+    <link rel="stylesheet" href="IEEE_Form_CSS.css">
+    <link rel="stylesheet" href="Navigation.css">
+</head>
+<body>
+    <div class="navigation">
+        <a href="mainpage.html">Welcome</a>
+        <a href="IEEE_HTML.html">Home</a>
+        <a href="IEEE_News.html">IEEE Newsroom</a>
+        <a href="IEEE_Photo_Gallery.html">Photo Gallery</a>
+        <a href="IEEE_History_IEEE.html">IEEE History</a>
+        <a href="IEEE_Form.html">Join Us</a>
+                <a href="IEEE_email.html">Email</a>
+                <a href="IEEE_CommitteeMembers.html">Committee Members</a>
+        <a href="bootstrap.html">Bootstrap</a>
+
+
+    </div>
+    <div class="space"></div>
+        <img src="https://static.vecteezy.com/system/resources/previews/046/884/963/non_2x/a-diverse-team-of-four-people-are-gathered-around-a-laptop-discussing-data-and-charts-in-a-business-meeting-free-vector.jpg"
+        width="850" height="300">
+    <br>
+    <div>
+        <b>Why join us?</b>
+        <ul>
+            <ul>Be a part of a 25-year tradition that continues to innovate and inspire.</ul>
+            <ul>Collaborate with peers and mentors.</ul>
+            <ul>Unleash your imagination and have a significant impact!</ul>
+        </ul>
+    </div>
+    <br>
+    <div>
+        <b>Roles and responsibilities offered:</b>
+        <ul>
+            <li>Program Committee Member:</li>
+            <ul>Helps plan and organize technical workshops, seminars, and other events.</ul>
+            <li>Publicity/Marketing Committee Member:</li>
+            <ul>Promotes branch activities through social media, posters, and other means.</ul>
+            <li>Membership Development Committee Member:</li>
+            <ul>Recruits new members.
+                Works to increase member engagement.</ul>
+            <li>Webmaster/Social Media Coordinator:</li>
+            <ul>Maintains the branch's website and social media presence.</ul>
+            <li>Event Coordinator:</li>
+            <ul>Organizes specific events.</ul>
+        </ul>
+    </div>
+    <br>
+    <br>
+    <!-- Form Validation -->
+    <script>
+    function data(){
+        var a=document.getElementById("n1").value;
+        var b=document.getElementById("n2").value;
+        var c=document.getElementById("n3").value;
+        var d=document.getElementById("n4").value;
+        var e=document.getElementById("n5").value;
+        var f=document.getElementById("n6").value;
+        var g=document.getElementById("n7").value;
+        var h=document.getElementById("n8").value;
+        var i=document.getElementById("n9").value;
+        var j=document.getElementById("n10").value;
+        var k=document.getElementById("n11").value;
+        if(a==""||b==""||c==""||d==""||e==""||f==""||g==""||h==""||i==""||j=="")
+        {
+            alert("All fields are mandatory");
+            return false;
+        }
+        else if(k.length!=10)
+        {
+            alert("Please write a 10 digit contact number!");
+            return false;
+        }
+        else if(isNaN(k))
+        {
+            alert("Please write only numbers as your contact number!");
+            return false;
+        }
+        else
+        {
+            true;
+        }
+    }
+    </script>
+    <!-- Form  -->
+    <form name="myForm" onsubmit="return data()" action="submit.html">
+        <div>
+            First Name:<br><input type="text" id="n1">
+            <br><br>Middle Name:<br><input type="text" id="n2">
+            <br><br>Last Name:<br><input type="text" id="n3">
+        </div>
+        <br>
+        <div>
+            Name of college:<br><input type="text" id="n4">
+        </div>
+        <br>
+        <div>
+            E-mail:<br><input type="email"  id="n5">
+        </div>
+        <br>
+        <div>
+            Contact number:<br><input type="text" id="n11">
+        </div>
+        <br>
+        <div>
+            Date of birth:<br><input type="date" id="n6">
+        </div>
+        <br><br>
+        <div>
+            Gender:&emsp; Male:<input type="radio" id="n7">
+            Female:<input type="radio" id="n8">
+        </div>
+        <br><br>
+        <div>
+            Enter Role as volunteer
+            <select id="n9">
+                <option value="blank"></option>
+                <option value="Program Committee">Program Committee Member</option>
+                <option value="Publicity">Publicity/Marketing Committee Member</option>
+                <option value="Membership Development">Membership Development Committee Member</option>
+                <option value="Social Media">Webmaster/Social Media Coordinator</option>
+                <option value="Event Coordinator">Event Coordinator</option>
+            </select>
+        </div>
+        <br><br>
+        <div>
+            For Queries, pls write in space given below:
+            <br> <br>
+            <textarea name="myText" cols="95" rows="8" id="n10"></textarea>
+        </div>
+        <br>
+        <div>
+            <input type="reset"> &emsp;
+            <input type="submit" >
+        </div>
+</body>
+</html>

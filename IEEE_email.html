@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-mail</title>
+    <link rel="stylesheet" href="Navigation.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <style>
+        body{
+            background-color: lightblue;
+            font-size: 18px;
+            text-align: center;
+            top:0;
+        }
+        h2{
+            background-color: wheat;
+        }
+        .form-group{
+            background-color: wheat;
+            padding:10px;
+            height:95px;
+        }
+        button{
+            cursor: pointer;
+        }
+        span{
+            background-color: white;
+            padding: 5px;
+            font-size: 20px;
+
+        }
+        input{
+            padding:10px;
+            font-size: 18px;
+        }
+        textarea{
+            font-size: 18px;
+        }
+        #Message{
+            height:170px;
+        }
+    </style>
+</head>
+<body>
+            <div class="navigation">
+            <a href="mainpage.html">Welcome page</a>
+            <a href="IEEE_HTML.html">Home</a>
+            <a href="IEEE_News.html">IEEE Newsroom</a>
+            <a href="IEEE_Photo_Gallery.html">Photo Gallery</a>
+            <a href="IEEE_History_IEEE.html">IEEE History</a>
+            <a href="IEEE_Form.html">Join Us</a>
+            <a href="IEEE_email.html">Email</a>
+            <a href="IEEE_CommitteeMembers.html">Committee Members</a>
+        <a href="bootstrap.html">Bootstrap</a>
+
+        </div>
+        <br>
+        <h2 class="text-center mb-4">To Send an E-mail</h2>
+        <div class="container custom-div">
+        <form id="emailForm" class="email-form">
+            <div class="form-group">
+                <label for="senderEmail">From:</label>
+                <input type="email" id="senderEmail" name="senderEmail" class="form-control" placeholder="Your Email" required>
+            </div>
+            <br>
+            <div class="form-group">
+                <label for="receiverEmail">To:</label>
+                <input type="email" id="receiverEmail" name="receiverEmail" class="form-control" placeholder="Recipient Email" required>
+            </div>
+            <br>
+            <div class="form-group">
+                <label for="subject">Subject:</label>
+                <input type="text" id="subject" name="subject" class="form-control" placeholder="Subject" required>
+            </div>
+             <br>
+           <div class="form-group" id="Message">
+                <label for="message">Your Message:</label>
+                <textarea id="message" name="message" rows="4" class="form-control" placeholder="Write your message here..." required></textarea>
+           </div>
+            <span>
+                <button type="submit" class="btn apply-btn">Send Email</button>
+            </span>
+            </form>
+    </div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      
+        (function () {
+            emailjs.init("BFDjNJ6h8B4hXN8D7"); 
+        })();
+
+       
+        document.getElementById('emailForm').addEventListener('submit', function (event) {
+            event.preventDefault();
+
+       
+            let senderEmail = document.getElementById("senderEmail").value;
+            let receiverEmail = document.getElementById("receiverEmail").value;
+            let subject = document.getElementById("subject").value;
+            let message = document.getElementById("message").value;
+
+            if (!senderEmail || !receiverEmail || !subject || !message) {
+                alert("Please fill in all fields before sending.");
+                return;
+            }
+
+            const emailPattern = /^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,6}$/;
+            if (!emailPattern.test(senderEmail)) {
+                alert("Please enter a valid sender email address.");
+                return;
+            }
+            if (!emailPattern.test(receiverEmail)) {
+                alert("Please enter a valid recipient email address.");
+                return;
+            }
+
+            let templateParams = {
+                from_email: senderEmail,
+                to_email: receiverEmail,
+                subject: subject,
+                message: message
+            };
+
+            emailjs.send("service_7l28ojy", "template_lwoknqj", templateParams)
+                .then(function (response) {
+                    alert("Email sent successfully to " + receiverEmail);
+                    document.getElementById("emailForm").reset(); 
+                })
+                .catch(function (error) {
+                    console.error("Email sending error:", error);
+                    alert("Failed to send email. Check the console for more details.");
+                });
+        });
+    </script>
+
+</body>
+</html>

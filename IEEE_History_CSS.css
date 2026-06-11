@@ -1,0 +1,75 @@
+@keyframes Name {
+    from{
+        background-color:darkblue;
+    }
+    to{
+        background-image: none;
+        opacity:1;
+    }
+}
+h1{
+    background-color: darkgoldenrod;
+      animation:Name 2s;
+      color:white;
+      font-size:50px;
+      text-align: center;
+}
+
+body{
+    font-size:16px;
+    background-image: url("https://img.freepik.com/free-vector/old-nautical-map-template_225004-981.jpg?ga=GA1.1.873307583.1743683938&semt=ais_hybrid&w=740");
+    margin-right:20px;
+    margin-left:10px;
+  }
+h3{
+    background-color:darkgoldenrod;
+    block-size:80px;
+    color:white;
+    font-family:cursive;
+    font-size:24px;
+    text-align:center;
+
+  } 
+span,div{
+    background-color:blanchedalmond;
+    display:flex;
+    font-size:20px;
+    font-family:'Times New Roman', Times, serif;
+    block-size:50%;
+  }
+div{
+  display:flex;
+  justify-content: center;
+  align-items: center;     
+  padding:3%;
+}
+h3{
+  display:flex;
+  justify-content: center; 
+  align-items: center;      
+  padding:1%;
+}
+@keyframes jumpFadeIn {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    50% {
+      transform: translateY(-20px);
+      opacity: 0.7;
+    }
+    70% {
+      transform: translateY(10px);
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  .jump-fade {
+    animation: jumpFadeIn 1s ease-out forwards;
+  }
+  img{
+    border-radius: 100px;
+  }

@@ -1,0 +1,82 @@
+.size{
+        margin-left: 320px;
+}
+body 
+{
+    background-color: azure;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    display: flex;
+    flex-wrap: wrap;
+}
+h1 
+{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    /* background-color: aquamarine; */
+    font-size:32px;
+    text-align: center;
+}
+h2,h3 
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    /* background-color: aqua; */
+    text-shadow: 10px;
+    font-size:32px;
+    text-align: center;
+}
+/* p 
+{
+    background-color: paleturquoise;
+}
+th 
+{
+    background-color: aquamarine;
+}
+li 
+{
+    background-color: limegreen;
+} */
+table 
+{
+    border-spacing: 30px;
+}
+.size{
+    font-size:40px;
+    color:grey;
+}
+img{
+    box-shadow:50px black;
+    border-radius: 20px;
+}
+@keyframes appear
+{
+    from{
+        opacity: 0;
+        scale: 0.8;
+    }
+    to{
+        opacity: 1;
+        scale:1;
+    }
+}
+.shadow,.block,video,table{
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range:entry 0% cover 40%;
+}
+.shadow,.MyName,.size{
+  animation: fadeIn 1.5s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0; 
+  }
+  to {
+    opacity: 1;
+  }
+}
+.MyName{
+    align-content: center;
+    background-color: gold;
+}
